@@ -8,10 +8,7 @@
   <audio id="clic" src="https://www.myinstants.com/media/sounds/minecraft_click.mp3"></audio>
 
   <link rel="stylesheet" href="Game.css">
-
-  <!-- 🔥 Necesario para los iconos -->
-  <link rel="stylesheet" 
-        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
 
 <body>
@@ -32,20 +29,15 @@
       </div>
 
       <button onclick="toggleMenu('login-form')">INICIAR SESIÓN</button>
+      <button onclick="toggleMenu('register-form')" class="btn-register">REGISTRARSE</button>
 
-      <button onclick="toggleMenu('register-form')" class="btn-register">
-        REGISTRARSE
-      </button>
-
-      <form id="login-form" class="form-container" aria-label="Formulario de inicio de sesión" 
-            onsubmit="event.preventDefault(); alert('Login simulado');">
+      <form id="login-form" class="form-container" aria-label="Formulario de inicio de sesión" onsubmit="event.preventDefault(); alert('Login simulado');">
         <input type="email" placeholder="Correo electrónico" required>
         <input type="password" placeholder="Contraseña" required>
         <button type="submit">Ingresar</button>
       </form>
 
-      <form id="register-form" class="form-container" aria-label="Formulario de registro" 
-            onsubmit="event.preventDefault(); alert('Registro simulado');">
+      <form id="register-form" class="form-container" aria-label="Formulario de registro" onsubmit="event.preventDefault(); alert('Registro simulado');">
         <input type="email" placeholder="Correo electrónico" required>
         <input type="password" placeholder="Contraseña" required>
         <button type="submit">Registrarse</button>
@@ -86,40 +78,20 @@
 
 
     <article id="info-box" role="status" aria-live="polite">
-      <p id="info-default">
-         CAP3 en un callejón remoto un caballero despertó, este confundido por no reconocer donde esta se levantaría para encontrar pistas,
-un alma desamparada pediría ayuda al caballero pero este desconfiado la amenazaría, el alma intentaría convencer al caballero,
-este con dudas aceptaría ayudar y ahora seria acompañado por el alma a descubrir que lo ancla a esta ciudad.
-      </p>
+      <p id="info-default">CAP3 en un callejón remoto un caballero despertó...</p>
     </article>
 
 
-    
     <section id="extra-boxes">
-      <article class="cuadro"><p>CAP 1
-Fox, un zorro de aspecto citadino, dónde su único labor y trabajo era reparar televisiones en 
-la gran maximundo, un día reparando una tele vieja (traído por un tipo extraño), 
-la televisión empieza a hacer cosas extrañas y es succionado por ella,
-siendo transportado a un campo de girasoles parlanchines, 
-estos siendo asombrados por su presencia.</p></article>
-
-      <article class="cuadro"><p>CAP 2
-En lo profundo de un bosque olvidado, un pequeño slime absorbe a un humano y despierta con mente e instinto. Una voz atrapada clama ayuda desde una ciudad desconocida. Con inocencia y curiosidad, el slime cruza un portal esmeralda que lo lanza a una aventura llena de enigmas, peligros y decisiones que definirán su destino.</p></article>
+      <article class="cuadro"><p>CAP 1 Fox, un zorro de aspecto citadino, dónde su único labor y trabajo era reparar televisiones en la gran maximundo, un día reparando una tele vieja (traído por un tipo extraño), la television empieza a hacer cosas extrañas y es succionado por ella, siendo transportado a un campo de girasoles parlanchines, estos siendo asombrados por su presencia</p></article>
+      <article class="cuadro"><p>CAP2 En lo profundo de un bosque olvidado, un pequeño slime absorbe a un humano y despierta con mente e instinto. Una voz atrapada clama ayuda desde una ciudad desconocida. Una inocencia y curiosidad, el slime cruza un portal esmeralda que lo lanza a una aventura llena de enigmas, peligros y decisiones que definirán su destino.</p></article>
     </section>
 
 
     <section id="historia">
       <h2>La historia</h2>
-      <p>hubo una vez que un ser angelical bajo de los cielos para "salvar" al mundo.
-este ser fue traicionado y encerrado por los seres humanos.
-los seres mas inteligentes se dieron cuenta que el angel irradiaba una fuerte energía.
-ellos dividieron al angel en objetos que darían energía a su mundo.
-pero esta energía trajo desgracia al mundo, haciendo que los seres mutaran en criaturas distintas.
-algunas siendo mas dóciles, otras siendo mas agresivas y unas pocas manteniendo su cuerpo mortal.
-ahora en el 21XX después del uso de los poderes del angel la tierra se terraformaria en un super continente
-conllevando que el angel busque la ayuda de 3 campeones para ser liberado de las garras de la humanidad.</p>
+      <p>hubo una vez que un ser angelical bajo de los cielos para "salvar" al mundo. este ser fue traicionado y encerrado por los seres humanos. los seres mas inteligentes se dieron cuenta que el angel irradiaba una fuerte energía. ellos dividieron al angel en objetos que darían energía a su mundo. pero esta energía trajo desgracia al mundo, haciendo que los seres mutaran en criaturas distintas. algunas siendo mas dóciles, otras siendo mas agresivas y unas pocas manteniendo su cuerpo mortal. ahora en el 21XX después del uso de los poderes del angel la tierra se terraformaria en un super continente conllevando que el angel busque la ayuda de 3 campeones para ser liberado de las garras de la humanidad.</p>
     </section>
-
 
     <section id="caracteristicas">
       <h2>Características principales</h2>
@@ -133,36 +105,30 @@ conllevando que el angel busque la ayuda de 3 campeones para ser liberado de las
 
     <section id="galeria">
       <h2>Imágenes</h2>
-
       <figure>
         <img src="Sin título11.jpg" alt="Escena 1" style="max-width:360px;">
         <figcaption>Escena principal.</figcaption>
       </figure>
-
       <figure>
         <img src="Sin título10.jpg" alt="Escena 2" style="max-width:360px;">
         <figcaption>Ambiente oscuro.</figcaption>
       </figure>
     </section>
 
-
     <section id="progreso">
       <h2>Progreso del desarrollo</h2>
       <details>
         <summary>Estado actual</summary>
-        <p>Está en pleno desarrollo y estimamos que lo tendremos completo en 1 mes o más.</p>
+        <p>Está en pleno desarrollo...</p>
       </details>
     </section>
 
-
     <section id="contacto">
       <h2>¿Querés recibir novedades?</h2>
-
       <form>
         <input id="correo-placeholder" type="email" placeholder="Tu correo electrónico" required>
         <button id="boton-enviar">Enviar</button>
       </form>
-
       <address>
         Contacto: contacto@angelcaido.com<br>
         Dirección: Calle FASA 124, Buenos Aires
@@ -170,7 +136,6 @@ conllevando que el angel busque la ayuda de 3 campeones para ser liberado de las
     </section>
 
 
-    <!-- detalles -->
     <section id="detail-1" class="detail-section" aria-hidden="true">
       <h2>Lucas Pérez — Programador</h2>
       <p>Información detallada...</p>
@@ -209,24 +174,17 @@ conllevando que el angel busque la ayuda de 3 campeones para ser liberado de las
   </aside>
 
 
-  <!-- 🔥 FOOTER NUEVO CON ICONOS -->
   <footer class="footer-redes">
-
     <div class="redes-container">
-      <a href="https://www.youtube.com" target="_blank" class="icono-red social-youtube">
-        <i class="fab fa-youtube"></i>
-      </a>
-
-      <a href="https://www.instagram.com/proyecto.angel.videojuego/#" target="_blank" class="icono-red social-instagram">
-        <i class="fab fa-instagram"></i>
-      </a>
+      <a href="https://youtu.be/SC4S5Abzf5k?feature=shared" target="_blank" class="icono-red social-youtube"><i class="fab fa-youtube"></i></a>
+      <a href="https://www.instagram.com/proyecto.angel.videojuego/#" target="_blank" class="icono-red social-instagram"><i class="fab fa-instagram"></i></a>
     </div>
-
     <p class="texto-redes">Síguenos para más contenido y novedades.</p>
-
     <p>&copy; 2025 El Ángel Caído - Todos los derechos reservados</p>
+    <a href="https://www.mediafire.com/file/spz6lmy2fvoaoni/angel_caido.zip/file" target="_blank" class="download-btn">Descargar Juego</a>
   </footer>
 
   <script src="game.js"></script>
+  <a href="https://www.mediafire.com/file/spz6lmy2fvoaoni/angel_caido.zip/file" target="_blank" class="download-btn">Descargar Juego</a>
 </body>
 </html>
